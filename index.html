@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Idle Space Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header HUD -->
+    <div id="hud">
+      <div id="hud-left">
+        <span id="coins-display">&#9733; <span id="coin-count">0</span></span>
+        <span id="cps-display">+<span id="cps-count">0</span>/s</span>
+      </div>
+      <div id="hud-center">
+        <span id="wave-display">Wave <span id="wave-num">1</span></span>
+      </div>
+      <div id="hud-right">
+        <span id="score-display">Score: <span id="score-num">0</span></span>
+      </div>
+    </div>
+
+    <!-- Game canvas -->
+    <div id="canvas-wrapper">
+      <canvas id="gameCanvas"></canvas>
+      <div id="tap-hint">Tap to shoot!</div>
+    </div>
+
+    <!-- Shop panel -->
+    <div id="shop">
+      <div id="shop-title">UPGRADES</div>
+      <div id="shop-items">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
